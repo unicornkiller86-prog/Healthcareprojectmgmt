@@ -113,27 +113,17 @@ Key fields: lot/expiry (when applicable), site, storage location, status.
 
 ## 5) 90-day rollout plan
 
-### Phase 1 (Weeks 1–2): Foundation
+### Phase 1 (Weeks 1 to 2): Foundation
 - Populate all templates with baseline data.
 - Confirm owners and reporting cadence.
 - Define RAG status criteria (Green/Amber/Red).
 
-### Phase 2 (Weeks 3–6): Workflow activation
+### Phase 2 (Weeks 3 to 6): Workflow activation
 - Launch daily and weekly meetings with template-driven agendas.
 - Begin monthly finance and policy review cycles.
 - Start KPI tracking with baseline targets.
 
-### Phase 3 (Weeks 7–12): Optimization
+### Phase 3 (Weeks 7 to 12): Optimization
 - Remove redundant meetings and duplicate trackers.
 - Add automated reminders for policy and credential expiry.
 - Tighten escalation paths for safety, staffing, and supply risks.
-
-## 6) Suggested tooling next step
-
-If you want, this repo can be extended into a lightweight app (e.g., Next.js + Supabase or Airtable + automation) with:
-
-- role-based dashboards
-- task reminders
-- policy document versioning
-- site-level KPI visualization
-- recurring report generation
